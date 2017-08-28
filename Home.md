@@ -8,3 +8,7 @@
 |Maxwell Oliveira     || |
 |Taynara Carvalho     |<tayhcarvalho@gmail.com> |[tayh](https://github.com/tayh) |
 |Vinícius Bandeira |||
+
+|              **Monitor**                |            **__Email__**              | 
+|:-------------------------------:|:---------------------------:|
+| Pedro Ivo | andradepedroivo@gmail.com |
