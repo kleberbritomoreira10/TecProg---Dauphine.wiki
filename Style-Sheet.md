@@ -248,6 +248,55 @@
     break;
     }
 
+## Repetition ​ structure:​ ​ While	
+
+* While follows the same if pattern.
+
+**Good example:**
+
+    while ( count < number_elements ) 
+    {
+        sum_elements = sum_elements + 1;
+    }
+
+**Bad Example:**
+
+    while (condition) continue ;
+
+## Repetition ​ structure:​ ​ For
+
+* The for structure follows the same if pattern.
+
+**Good example:**
+
+    int i = 0;
+    for ( i = 0;  i  <  number_elements;  i++ ) 
+    {
+        cout << number_elements;
+    }
+
+**Bad Example:**
+
+    for (condition) continue;
+
+* Only loop control statements must be included in the for() construction.
+
+**Good example:**
+
+    sum = 0;
+    for( i = 0;  i < 100;  i++ ) 
+    {
+        sum += value[i];
+    }
+
+**Bad Example:**
+
+    for(i =  0; sum = 0; i < 100; i++)
+    {
+        sum +=value[i];
+    }
+
+
 
 ## Header Style
 * There should always be the file name
