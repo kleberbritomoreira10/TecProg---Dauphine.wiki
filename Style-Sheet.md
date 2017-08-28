@@ -112,6 +112,38 @@
 * Place named constants as local as possible.
 * Do not use global variables to get around the need to pass parameters.
 
+## Array
+
+* Array with one dimension, or with more than one, use a single space only for separate the equal sign, to separate the brackets  and also to separate values inside on the same array.
+
+**Good example:**
+
+    int test_score [ ] = { 74, 87, 91 };
+    char grades [ 5 ];
+    char matrix [ 32 ] [ 16 ];
+
+**Bad Example:**
+
+    int test_score[ ]={ 74,87,91 };
+    char grades[ 5 ] ;
+    char matrix[ 32 ][ 16 ] ;
+
+## Pointers and reference
+
+* C++ pointers and references should have their reference symbol next to the name rather than to the type.
+
+**Good example:**
+
+    float *pointer_name;
+    int  &reference_name; 
+
+**Bad Example:**
+
+    float* pointer_name;
+    int& reference_name; 
+ 
+
+
 ## Header Style
 * There should always be the file name
 * There must always be the purpose of this file
