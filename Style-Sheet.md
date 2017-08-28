@@ -319,6 +319,32 @@
         sum +=value[i];
     }
 
+## Comments
+
+* Comments begin with capital letter
+* Use only // in comments to one line
+
+**Good example:**
+
+    // This is a simple comment.
+
+**Bad Example:**
+
+    /*This is a simple comment*/	
+
+* Comments with more than one line should start with / * and close with * / following the structure of the following example:
+
+**Good example:**
+
+    /* This function calculates the profit
+       of the month in the sales department */
+
+**Bad Example:**
+
+    // This function calculates the profit
+    // of the month in the sales department 
+
+
 ## Header Style
 * There should always be the file name
 * There must always be the purpose of this file
