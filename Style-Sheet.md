@@ -39,12 +39,12 @@
 
 **Good example:**
     	  
-    	  /*Nome do Jogo 
-    	   *Universidade de Brasília - FGA
-    	   *Técnicas de Programação, 2/2017
+    	  /* Nome do Jogo 
+    	   * Universidade de Brasília - FGA
+    	   * Técnicas de Programação, 2/2017
     	   * @file name_of_file.cpp
     	   * A description which can be long and explain the complete
     	   * functionality of this module even with indented code examples.
-    	    Class/Function however should not be documented here*/
+    	   * Class/Function however should not be documented here*/
 
 
