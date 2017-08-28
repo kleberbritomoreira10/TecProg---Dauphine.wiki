@@ -72,6 +72,28 @@
 
     int velocity_car;
 
+## Constants
+
+* Constants are written in all capital letters. Underscores may be used to separate words. For example, MAX_SIZE, E, PI;
+
+**Good example:**
+
+    MAX_SIZE, E, PI;
+
+**Bad Example:**
+
+    max_Size, e, Pi;
+
+* Use all uppercase letters, with underscores, for #ifndef/#define/#endif. For example:
+
+**Good example:**
+
+    #ifndef TIMEFILE_H, #define TIMEFILE_H;
+
+**Bad Example:**
+
+    #ifndef timeFile_h, #define timeFile_h;
+
 ## Header Style
 * There should always be the file name
 * There must always be the purpose of this file
