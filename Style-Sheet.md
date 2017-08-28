@@ -94,6 +94,24 @@
 
     #ifndef timeFile_h, #define timeFile_h;
 
+## Boolean
+
+* Boolean variables should be named so that they state the affirmative action.
+
+**Good example:**
+
+    bool valid;  //Use this affirmative form.
+
+**Bad Example:**
+
+    bool notValid; //Avoid this
+
+## Global vs. Local Variables
+
+* Declare variables to be local to the function(s) in which they are used. 
+* Place named constants as local as possible.
+* Do not use global variables to get around the need to pass parameters.
+
 ## Header Style
 * There should always be the file name
 * There must always be the purpose of this file
