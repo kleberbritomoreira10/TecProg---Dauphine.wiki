@@ -6,7 +6,7 @@
 |:-------------------------------:|:---------------------------:|:---------------------------:| 
 |Ebezener Andrade    |<ebenezerandrade1@gmail.com>|[ebenezerandrade](https://github.com/ebenezerandrade) |
 |Filipe Ribeiro      |<filiperibeirom7@gmail.com>|[filiperibeiro77](https://github.com/filiperibeiro77)|
-|Kleber Brito    |||
+|Kleber Brito    |<kleberbritomoreira10@gmail.com>|[kleberbritomoreira10](https://github.com/kleberbritomoreira10)|
 |Maxwell Oliveira     || |
 |Taynara Carvalho     |<tayhcarvalho@gmail.com> |[tayh](https://github.com/tayh) |
 |Vinícius Bandeira |||
