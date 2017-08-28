@@ -41,7 +41,28 @@
             London_liverpool
        };
 
-    
+* For declaration:
+  * attributes
+  * variables
+  * methods
+
+**Snake case:** Writes compound words or phrases in which the elements are separated with one underscore character (_) and no spaces, with each element's initial letter usually lowercased within the compound and the first letter after underscore also lower case—as in "foo_bar". If have more word, the same pattern above will applied.
+
+**Good example:**
+
+    int do_stuff ( int some_number ) 
+    {
+        return some_number * 2;
+    }
+
+
+**Bad Example:**
+
+    int doStuff(int someNumber){
+        return someNumber*2;
+    }
+
+ 
 ## Header Style
 * There should always be the file name
 * There must always be the purpose of this file
