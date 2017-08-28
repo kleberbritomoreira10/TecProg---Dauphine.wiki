@@ -3,7 +3,7 @@
 |              **Nome**                |            **__Email__**              |      **GitHub** |
 |:-------------------------------:|:---------------------------:|:---------------------------:| 
 |Ebezener Ribeiro   || |
-|Felipe Ribeiro      |||
+|Filipe Ribeiro      |<filiperibeirom7@gmail.com>|[filiperibeiro77](https://github.com/filiperibeiro77)|
 |Kleber Brito    |||
 |Maxwell Oliveira     || |
 |Taynara Carvalho     |<tayhcarvalho@gmail.com> |[tayh](https://github.com/tayh) |
