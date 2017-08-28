@@ -215,6 +215,39 @@
     else if (cond2) cout << 2;
     else cout << 3;
 
+## Control​ ​ structure:​ ​ Switch
+
+* Defaults​ ​ and​ ​ cases​ ​ have​ ​ to​ ​ be​ ​ indented like an if statement;
+* ​Statements​ ​ of​ ​ switch​ ​ case​ ​ or​ ​ default​ ​ have​ ​ to​ ​ be​ ​ in​ ​ the​ ​ next​ ​ line​ ​after braces  and indented. 
+
+**Good example:**
+
+    switch​ ​ ( day_week​ ​ ) 
+    {
+    case​ ​ 1:
+        cout​ << ​ "Sunday"​;
+        break;
+    case​ ​ 2:
+        cout <<​ "Monday"​;
+        break;
+        //​ ​ ...
+    default:
+        cout << ​ " "​;
+        break;
+    }
+
+**Bad Example:**
+
+    switch​(day_week​ ​){
+    case​ ​ 1: ​cout​ << ​ "Sunday"​;
+    break;
+    case​ ​ 2: cout <<​ "Monday"​;
+    break;
+    //​ ​ ...
+    default: cout << ​ " "​;
+    break;
+    }
+
 
 ## Header Style
 * There should always be the file name
