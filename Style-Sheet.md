@@ -21,15 +21,16 @@
 
 **Good example:**
 
-    	  class Country_Region
-          {
-	    enum Distance
-	  {
-           London_Manchester,
-           London_Cardiff,
-           London_Liverpool
-           };
-           }
+    class Country_Region
+    {
+        enum Distance
+        {
+            London_Manchester,
+            London_Cardiff,
+            London_Liverpool
+        };
+    }
+           
 ## Header Style
 * There should always be the file name
 * There must always be the purpose of this file
