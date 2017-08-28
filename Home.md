@@ -9,7 +9,7 @@
 |Kleber Brito    |<kleberbritomoreira10@gmail.com>|[kleberbritomoreira10](https://github.com/kleberbritomoreira10)|
 |Maxwell de Oliveira     |<maxwell_oliveira2@hotmail.com>|[MaxOliveira](https://github.com/MaxOliveira) |
 |Taynara Carvalho     |<tayhcarvalho@gmail.com> |[tayh](https://github.com/tayh) |
-|Vinícius Bandeira |||
+|Vinícius Bandeira |<bandeiravinicius0@live.com>|[viniciusbandeira](https://github.com/viniciusbandeira)|
 
 |              **Coach**                |            **__Email__**              | 
 |:-------------------------------:|:---------------------------:|
