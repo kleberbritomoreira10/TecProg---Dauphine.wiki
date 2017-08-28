@@ -62,7 +62,16 @@
         return someNumber*2;
     }
 
- 
+* Initialize all variables when declaring
+
+**Good example:**
+
+    int velocity_car = 0;  
+
+**Bad Example:**
+
+    int velocity_car;
+
 ## Header Style
 * There should always be the file name
 * There must always be the purpose of this file
