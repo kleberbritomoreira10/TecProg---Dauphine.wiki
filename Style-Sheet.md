@@ -142,6 +142,42 @@
     float* pointer_name;
     int& reference_name; 
  
+## Coding​ ​ language
+
+* The​ ​ coding​ ​ language​ ​ for​ ​ programming​ ​ techniques​ ​ applying​ ​ is​ ​ English.
+
+## Strings
+
+* Strings must​ ​ be​ ​ written​ ​ between​ ​ double​ ​ quotes​ ​ ”.
+
+**Good example:**
+
+    ask_name = "Whats is your name? ";
+
+## Line Length
+
+* Avoid lines longer than 120 characters. When a statement won't fill in a single line, it may be necessary to break it.
+
+## Identation
+
+* When using braces, open on the below line to which it was called and close vertically aligned with the name to which called it. It include functions, class, control​ ​ structure and repetition among others.
+* Indent with 2 spaces — pick one and stick with it. Be consistent. Do not indent with the TAB key — your indents will generally be way too wide.
+* The​ ​ next​ ​ line​ ​ after​ ​ the​ ​ class​ ​ signature or file​ ​ have​ ​ to​ ​ be​ ​ a ​ ​ blank​ ​ line.
+* All files finish with blank lines.
+
+**Good example:**
+
+    void state_moving_crouch()
+    {
+        this -> player -> max_speed *= 2;
+        this -> player -> speed = 20;
+    }
+
+**Bad Example:**
+
+    void state_moving_crouch(){
+    this->player->maxSpeed *= 2;
+    this->player->speed = 20;}
 
 
 ## Header Style
