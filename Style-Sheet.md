@@ -179,6 +179,42 @@
     this->player->maxSpeed *= 2;
     this->player->speed = 20;}
 
+## Control​ ​ Structure:​ ​ IF
+* There​ ​ must​ ​ have​ ​ a ​ ​ blank​ ​ space​ ​ immediately​ ​ after​ ​ the​ ​ keyword​ ​ if.
+* There​ ​ must​ ​ have​ ​ a ​ ​ blank​ ​ space​ ​ between​ ​ the​ ​ parentheses​ ​ and​ ​ the​ ​ if condition.
+* ​The​ ​ comparison​ ​ operators​ ​ must​ ​ have​ ​ a ​ ​ blank​ ​ space​ ​ immediately​ ​ to​ ​ the​ ​ left and​ ​ the​ ​ right.​ ​If​ ​ line​ ​ exceed​ ​ 80​ ​ characters,​ ​ it​ ​ must​ ​ be​ ​ broken​ ​ into​ ​ multiple​ ​ lines​ ​ and​ ​ the condition​ ​ must​ ​ be​ ​ aligned​ ​ with​ ​ the​ ​ previous​ ​ one.
+* Braces must open in the below line the conditional structure, aligned vertically. Closing with the same aligned. 
+* ​The​ ​ body​ ​ must​ ​ be​ ​ written​ ​ between​ ​ braces, skipping 1 line,​ ​ even​ ​ when​ ​ it​ ​ is​ ​ a ​ ​ single​ ​ line.
+​ 'Else​ ​ if'​ ​ or​ ​ 'else'​ ​ must​ ​ be​ ​ initiated​ ​ on​ ​ the​ ​ same​ ​ line​ ​ of​ ​ the​ ​ closing​ ​ braces.
+* After​ ​ all​ ​ 'if'​ ​ or​ ​ 'else​ ​ if'​ ​ structure,​ ​ an​ ​ 'else'​ ​ structure​ ​ is​ ​ always​ ​ needed.
+* Avoid nested if statements — they can become very hard to understand and debug.
+
+**Good example:**
+
+    if​ ​( ​person_age​​ < ​18​ &&​ ​//​ ​There​ ​ is​ ​ more​ ​ than​ ​ 80​ ​ characters​ ​ here
+        person_vip ==​ NULL )​ ​
+    {
+        cout ​<< "Not​ ​ authorized​ ​ to​ ​ drive!"​ ;
+    }​ else​ ​
+      {
+            //​ ​ . ​ ​ . ​ ​ .
+      }
+    }
+
+    if​ ( week_day​ ​==​ ​1 ) 
+    ​{
+        cout​ <<​  "Sunday"​ ;
+    }​ else​ if​ ​( week_day​​ ==​ ​2​ )
+      {
+        cout​ << ​ "Monday"​;
+      }
+
+**Bad Example:**
+
+    if(cond1) cout << 1;
+    else if (cond2) cout << 2;
+    else cout << 3;
+
 
 ## Header Style
 * There should always be the file name
