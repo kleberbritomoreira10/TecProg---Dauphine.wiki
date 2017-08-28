@@ -1,4 +1,4 @@
-# Técnicas de Programação - Dauphine
+# Programming Techniques - Dauphine
 
 ## Team:
 
