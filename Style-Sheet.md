@@ -263,6 +263,29 @@
 
     while (condition) continue ;
 
+* The format while(true) should be used for infinite loops.
+
+**Good example:**
+
+    while ( true ) 
+    {
+        //  ...
+    }
+
+**Bad Example:**
+
+    while (;;)
+    {
+        //  ...
+    }
+    or 
+
+    while(1)
+    {
+        //  ...
+    }
+
+
 ## Repetition ​ structure:​ ​ For
 
 * The for structure follows the same if pattern.
@@ -295,8 +318,6 @@
     {
         sum +=value[i];
     }
-
-
 
 ## Header Style
 * There should always be the file name
