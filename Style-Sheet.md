@@ -30,7 +30,18 @@
             London_Liverpool
         };
     }
-           
+       
+**Bad Example:**
+
+    class Country_region
+        enum distance
+        {
+            London_manchester,
+            London_cardiff,
+            London_liverpool
+       };
+
+    
 ## Header Style
 * There should always be the file name
 * There must always be the purpose of this file
