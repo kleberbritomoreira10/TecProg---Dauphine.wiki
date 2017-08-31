@@ -18,7 +18,7 @@
 16 - [Header Style](https://github.com/kleberbritomoreira10/TecProg---Dauphine/wiki/Style-Sheet#header-style)<br>
 
 
-## 1- Naming Conventions:
+## 1 - Naming Conventions:
 
 * Domain abbreviations in method names, variables, constrains,  classes and attributes should be avoided. Do not use names and letters without a well-defined, easily understood meaning. Always use meaningful names.
 
