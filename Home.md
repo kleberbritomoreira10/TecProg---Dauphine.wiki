@@ -5,6 +5,8 @@
 </p>
 <p align="center">Jogo de plataforma 2D com elementos de stealth, que se passa em um reino de fantasia medieval. A princesa Nadine, personagem principal, tenta recuperar o reino que foi tomado de sua famı́lia por um grupo de nobres dissidentes, liderados por Richelieu, um mago poderoso. A princesa deve se manter escondida e iludir seus inimigos para alcançar seu objetivo.</p>
 
+
+
 ## Team:
 
 |              **Name**                |            **__Email__**              |      **GitHub** |
