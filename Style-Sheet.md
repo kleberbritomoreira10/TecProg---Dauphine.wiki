@@ -18,7 +18,7 @@
 16 - [Header Style](https://github.com/kleberbritomoreira10/TecProg---Dauphine/wiki/Style-Sheet#header-style)<br>
 
 
-## Naming Conventions:
+## 1- Naming Conventions:
 
 * Domain abbreviations in method names, variables, constrains,  classes and attributes should be avoided. Do not use names and letters without a well-defined, easily understood meaning. Always use meaningful names.
 
@@ -90,7 +90,7 @@
 
     int velocity_car;
 
-## Constants
+## 2 - Constants
 
 * Constants are written in all capital letters. Underscores may be used to separate words. For example, MAX_SIZE, E, PI;
 
@@ -112,7 +112,7 @@
 
     #ifndef timeFile_h, #define timeFile_h;
 
-## Boolean
+## 3 - Boolean
 
 * Boolean variables should be named so that they state the affirmative action.
 
@@ -124,13 +124,13 @@
 
     bool notValid; //Avoid this
 
-## Global vs. Local Variables
+## 4 - Global vs. Local Variables
 
 * Declare variables to be local to the function(s) in which they are used. 
 * Place named constants as local as possible.
 * Do not use global variables to get around the need to pass parameters.
 
-## Array
+## 5 - Array
 
 * Array with one dimension, or with more than one, use a single space only for separate the equal sign, to separate the brackets  and also to separate values inside on the same array.
 
@@ -146,7 +146,7 @@
     char grades[ 5 ] ;
     char matrix[ 32 ][ 16 ] ;
 
-## Pointers and reference
+## 6 - Pointers and reference
 
 * C++ pointers and references should have their reference symbol next to the name rather than to the type.
 
@@ -160,11 +160,11 @@
     float* pointer_name;
     int& reference_name; 
  
-## Coding​ ​ language
+## 7 - Coding​ ​ language
 
 * The​ ​ coding​ ​ language​ ​ for​ ​ programming​ ​ techniques​ ​ applying​ ​ is​ ​ English.
 
-## Strings
+## 8 - Strings
 
 * Strings must​ ​ be​ ​ written​ ​ between​ ​ double​ ​ quotes​ ​ ”.
 
@@ -172,11 +172,11 @@
 
     ask_name = "Whats is your name? ";
 
-## Line Length
+## 9 - Line Length
 
 * Avoid lines longer than 120 characters. When a statement won't fill in a single line, it may be necessary to break it.
 
-## Identation
+## 10 - Identation
 
 * When using braces, open on the below line to which it was called and close vertically aligned with the name to which called it. It include functions, class, control​ ​ structure and repetition among others.
 * Indent with 2 spaces — pick one and stick with it. Be consistent. Do not indent with the TAB key — your indents will generally be way too wide.
@@ -197,7 +197,7 @@
     this->player->maxSpeed *= 2;
     this->player->speed = 20;}
 
-## Control​ ​ Structure:​ ​ IF
+## 11 - Control​ ​ Structure:​ ​ IF
 * There​ ​ must​ ​ have​ ​ a ​ ​ blank​ ​ space​ ​ immediately​ ​ after​ ​ the​ ​ keyword​ ​ if.
 * There​ ​ must​ ​ have​ ​ a ​ ​ blank​ ​ space​ ​ between​ ​ the​ ​ parentheses​ ​ and​ ​ the​ ​ if condition.
 * ​The​ ​ comparison​ ​ operators​ ​ must​ ​ have​ ​ a ​ ​ blank​ ​ space​ ​ immediately​ ​ to​ ​ the​ ​ left and​ ​ the​ ​ right.​ ​If​ ​ line​ ​ exceed​ ​ 80​ ​ characters,​ ​ it​ ​ must​ ​ be​ ​ broken​ ​ into​ ​ multiple​ ​ lines​ ​ and​ ​ the condition​ ​ must​ ​ be​ ​ aligned​ ​ with​ ​ the​ ​ previous​ ​ one.
@@ -233,7 +233,7 @@
     else if (cond2) cout << 2;
     else cout << 3;
 
-## Control​ ​ structure:​ ​ Switch
+## 12 - Control​ ​ structure:​ ​ Switch
 
 * Defaults​ ​ and​ ​ cases​ ​ have​ ​ to​ ​ be​ ​ indented like an if statement;
 * ​Statements​ ​ of​ ​ switch​ ​ case​ ​ or​ ​ default​ ​ have​ ​ to​ ​ be​ ​ in​ ​ the​ ​ next​ ​ line​ ​after braces  and indented. 
@@ -266,7 +266,7 @@
     break;
     }
 
-## Repetition ​ structure:​ ​ While	
+## 13 - Repetition ​ structure:​ ​ While	
 
 * While follows the same if pattern.
 
@@ -304,7 +304,7 @@
     }
 
 
-## Repetition ​ structure:​ ​ For
+## 14 - Repetition ​ structure:​ ​ For
 
 * The for structure follows the same if pattern.
 
@@ -337,7 +337,7 @@
         sum +=value[i];
     }
 
-## Comments
+## 15 - Comments
 
 * Comments begin with capital letter
 * Use only // in comments to one line
@@ -363,7 +363,7 @@
     // of the month in the sales department 
 
 
-## Header Style
+## 16 - Header Style
 * There should always be the file name
 * There must always be the purpose of this file
 * There must always be the license name
