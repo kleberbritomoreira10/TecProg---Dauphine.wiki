@@ -1,21 +1,21 @@
 # Style Sheet C and C++
 
-1 - [Naming Conventions](https://github.com/kleberbritomoreira10/TecProg---Dauphine/wiki/Style-Sheet#naming-conventions)<br>
-2 - [Constants](https://github.com/kleberbritomoreira10/TecProg---Dauphine/wiki/Style-Sheet#constants)<br>
-3 - [Boolean](https://github.com/kleberbritomoreira10/TecProg---Dauphine/wiki/Style-Sheet#boolean)<br>
-4 - [Global vs. Local Variables](https://github.com/kleberbritomoreira10/TecProg---Dauphine/wiki/Style-Sheet#global-vs-local-variables)<br>
-5 - [Array](https://github.com/kleberbritomoreira10/TecProg---Dauphine/wiki/Style-Sheet#array)<br>
-6 - [Pointers and reference](https://github.com/kleberbritomoreira10/TecProg---Dauphine/wiki/Style-Sheet#pointers-and-reference)<br>
-7 - [Coding​ ​ language](https://github.com/kleberbritomoreira10/TecProg---Dauphine/wiki/Style-Sheet#coding--language)<br>
-8 - [Strings](https://github.com/kleberbritomoreira10/TecProg---Dauphine/wiki/Style-Sheet#strings)<br>
-9 - [Line Length](https://github.com/kleberbritomoreira10/TecProg---Dauphine/wiki/Style-Sheet#line-length)<br>
-10 - [Identation](https://github.com/kleberbritomoreira10/TecProg---Dauphine/wiki/Style-Sheet#identation)<br>
-11 - [Control​ ​ Structure:​ ​ IF](https://github.com/kleberbritomoreira10/TecProg---Dauphine/wiki/Style-Sheet#control--structure--if)<br>
-12 - [Control​ ​ structure:​ ​ Switch](https://github.com/kleberbritomoreira10/TecProg---Dauphine/wiki/Style-Sheet#control--structure--switch)<br>
-13 - [Repetition ​ structure:​ ​ While](https://github.com/kleberbritomoreira10/TecProg---Dauphine/wiki/Style-Sheet#repetition--structure--while)<br>
-14 - [Repetition ​ structure:​ ​ For](https://github.com/kleberbritomoreira10/TecProg---Dauphine/wiki/Style-Sheet#repetition--structure--for)<br>
+1 - [Naming Conventions](https://github.com/kleberbritomoreira10/TecProg---Dauphine/wiki/Style-Sheet#1---naming-conventions)<br>
+2 - [Constants](https://github.com/kleberbritomoreira10/TecProg---Dauphine/wiki/Style-Sheet#2---constants)<br>
+3 - [Boolean](https://github.com/kleberbritomoreira10/TecProg---Dauphine/wiki/Style-Sheet#3---boolean)<br>
+4 - [Global vs. Local Variables](https://github.com/kleberbritomoreira10/TecProg---Dauphine/wiki/Style-Sheet#4---global-vs-local-variables)<br>
+5 - [Array](https://github.com/kleberbritomoreira10/TecProg---Dauphine/wiki/Style-Sheet#5---array)<br>
+6 - [Pointers and reference](https://github.com/kleberbritomoreira10/TecProg---Dauphine/wiki/Style-Sheet#6---pointers-and-reference)<br>
+7 - [Coding​ ​ language](https://github.com/kleberbritomoreira10/TecProg---Dauphine/wiki/Style-Sheet#7---coding--language)<br>
+8 - [Strings](https://github.com/kleberbritomoreira10/TecProg---Dauphine/wiki/Style-Sheet#8---strings)<br>
+9 - [Line Length](https://github.com/kleberbritomoreira10/TecProg---Dauphine/wiki/Style-Sheet#9---line-length)<br>
+10 - [Identation](https://github.com/kleberbritomoreira10/TecProg---Dauphine/wiki/Style-Sheet#10---identation)<br>
+11 - [Control​ ​ Structure:​ ​ IF](https://github.com/kleberbritomoreira10/TecProg---Dauphine/wiki/Style-Sheet#11---control--structure--if)<br>
+12 - [Control​ ​ structure:​ ​ Switch](https://github.com/kleberbritomoreira10/TecProg---Dauphine/wiki/Style-Sheet#12---control--structure--switch)<br>
+13 - [Repetition ​ structure:​ ​ While](https://github.com/kleberbritomoreira10/TecProg---Dauphine/wiki/Style-Sheet#13---repetition--structure--while)<br>
+14 - [Repetition ​ structure:​ ​ For](https://github.com/kleberbritomoreira10/TecProg---Dauphine/wiki/Style-Sheet#15---comments)<br>
 15 - [Comments](https://github.com/kleberbritomoreira10/TecProg---Dauphine/wiki/Style-Sheet#comments)<br>
-16 - [Header Style](https://github.com/kleberbritomoreira10/TecProg---Dauphine/wiki/Style-Sheet#header-style)<br>
+16 - [Header Style](https://github.com/kleberbritomoreira10/TecProg---Dauphine/wiki/Style-Sheet#16---header-style)<br>
 
 
 ## 1 - Naming Conventions:
