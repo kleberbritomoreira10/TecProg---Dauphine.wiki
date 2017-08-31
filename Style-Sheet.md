@@ -1,5 +1,23 @@
 # Style Sheet C and C++
 
+1 - [Naming Conventions](https://github.com/kleberbritomoreira10/TecProg---Dauphine/wiki/Style-Sheet#naming-conventions)<br>
+2 - [Constants](https://github.com/kleberbritomoreira10/TecProg---Dauphine/wiki/Style-Sheet#constants)<br>
+3 - [Boolean](https://github.com/kleberbritomoreira10/TecProg---Dauphine/wiki/Style-Sheet#boolean)<br>
+4 - [Global vs. Local Variables](https://github.com/kleberbritomoreira10/TecProg---Dauphine/wiki/Style-Sheet#global-vs-local-variables)<br>
+5 - [Array](https://github.com/kleberbritomoreira10/TecProg---Dauphine/wiki/Style-Sheet#array)<br>
+6 - [Pointers and reference](https://github.com/kleberbritomoreira10/TecProg---Dauphine/wiki/Style-Sheet#pointers-and-reference)<br>
+7 - [Coding​ ​ language](https://github.com/kleberbritomoreira10/TecProg---Dauphine/wiki/Style-Sheet#coding--language)<br>
+8 - [Strings](https://github.com/kleberbritomoreira10/TecProg---Dauphine/wiki/Style-Sheet#strings)<br>
+9 - [Line Length](https://github.com/kleberbritomoreira10/TecProg---Dauphine/wiki/Style-Sheet#line-length)<br>
+10 - [Identation](https://github.com/kleberbritomoreira10/TecProg---Dauphine/wiki/Style-Sheet#identation)<br>
+11 - [Control​ ​ Structure:​ ​ IF](https://github.com/kleberbritomoreira10/TecProg---Dauphine/wiki/Style-Sheet#control--structure--if)<br>
+12 - [Control​ ​ structure:​ ​ Switch](https://github.com/kleberbritomoreira10/TecProg---Dauphine/wiki/Style-Sheet#control--structure--switch)<br>
+13 - [Repetition ​ structure:​ ​ While](https://github.com/kleberbritomoreira10/TecProg---Dauphine/wiki/Style-Sheet#repetition--structure--while)<br>
+14 - [Repetition ​ structure:​ ​ For](https://github.com/kleberbritomoreira10/TecProg---Dauphine/wiki/Style-Sheet#repetition--structure--for)<br>
+15 - [Comments](https://github.com/kleberbritomoreira10/TecProg---Dauphine/wiki/Style-Sheet#comments)<br>
+16 - [Header Style](https://github.com/kleberbritomoreira10/TecProg---Dauphine/wiki/Style-Sheet#header-style)<br>
+
+
 ## Naming Conventions:
 
 * Domain abbreviations in method names, variables, constrains,  classes and attributes should be avoided. Do not use names and letters without a well-defined, easily understood meaning. Always use meaningful names.
