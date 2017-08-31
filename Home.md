@@ -1,5 +1,9 @@
 # Programming Techniques - Dauphine
 
+<p align="center"> 
+<img src="https://github.com/kleberbritomoreira10/TecProg---Dauphine/blob/master/docs/DV/images/dauphine_logo.png">
+</p>
+
 ## Team:
 
 |              **Name**                |            **__Email__**              |      **GitHub** |
