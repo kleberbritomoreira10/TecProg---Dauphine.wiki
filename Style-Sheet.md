@@ -22,11 +22,12 @@
 
 * Domain abbreviations in method names, variables, constrains,  classes and attributes should be avoided. Do not use names and letters without a well-defined, easily understood meaning. Always use meaningful names.
 
-**Good example:**
+:smiley: **Good example:** 
+
 ```cpp
     tower();
 ```
-**Bad Example:**
+:weary: **Bad Example:**
 ```cpp
     twr();
 ```
@@ -37,7 +38,7 @@
 
 **Snake case:** Writes compound words or phrases in which the elements are separated with one underscore character (_) and no spaces, with each element's initial letter usually uppercased within the compound and the first letter upper and the first letter after underscore also — as in "Hello_Word". If have more word, the same pattern above will applied.  
 
-**Good example:**
+:smiley: **Good example:**
 
 ```cpp
     class Country_Region
@@ -51,7 +52,7 @@
     }
 ```
        
-**Bad Example:**
+:weary: **Bad Example:**
 ```cpp
     class Country_region
         enum distance
@@ -68,7 +69,7 @@
 
 **Snake case:** Writes compound words or phrases in which the elements are separated with one underscore character (_) and no spaces, with each element's initial letter usually lowercased within the compound and the first letter after underscore also lower case—as in "foo_bar". If have more word, the same pattern above will applied.
 
-**Good example:**
+:smiley: **Good example:**
 ```cpp
     int do_stuff ( int some_number ) 
     {
@@ -76,7 +77,7 @@
     }
 ```
 
-**Bad Example:**
+:weary: **Bad Example:**
 ```cpp
     int doStuff(int someNumber){
         return someNumber*2;
@@ -84,11 +85,11 @@
 ```
 * Initialize all variables when declaring
 
-**Good example:**
+:smiley: **Good example:**
 ```cpp
     int velocity_car = 0;  
 ```
-**Bad Example:**
+:weary: **Bad Example:**
 ```cpp
     int velocity_car;
 ```
@@ -96,21 +97,21 @@
 
 * Constants are written in all capital letters. Underscores may be used to separate words. For example, MAX_SIZE, E, PI;
 
-**Good example:**
+:smiley: **Good example:**
 ```cpp
     MAX_SIZE, E, PI;
 ```
-**Bad Example:**
+:weary: **Bad Example:**
 ```cpp
     max_Size, e, Pi;
 ```
 * Use all uppercase letters, with underscores, for #ifndef/#define/#endif. For example:
 
-**Good example:**
+:smiley: **Good example:**
 ```cpp
     #ifndef TIMEFILE_H, #define TIMEFILE_H;
 ```
-**Bad Example:**
+:weary: **Bad Example:**
 ```cpp
     #ifndef timeFile_h, #define timeFile_h;
 ```
@@ -118,11 +119,11 @@
 
 * Boolean variables should be named so that they state the affirmative action.
 
-**Good example:**
+:smiley: **Good example:**
 ```cpp
     bool valid;  //Use this affirmative form.
 ```
-**Bad Example:**
+:weary: **Bad Example:**
 ```cpp
     bool notValid; //Avoid this
 ```
@@ -136,13 +137,13 @@
 
 * Array with one dimension, or with more than one, use a single space only for separate the equal sign, to separate the brackets  and also to separate values inside on the same array.
 
-**Good example:**
+:smiley: **Good example:**
 ```cpp
     int test_score [ ] = { 74, 87, 91 };
     char grades [ 5 ];
     char matrix [ 32 ] [ 16 ];
 ```
-**Bad Example:**
+:weary: **Bad Example:**
 ```cpp
     int test_score[ ]={ 74,87,91 };
     char grades[ 5 ] ;
@@ -152,12 +153,12 @@
 
 * C++ pointers and references should have their reference symbol next to the name rather than to the type.
 
-**Good example:**
+:smiley: **Good example:**
 ```cpp
     float *pointer_name;
     int  &reference_name; 
 ```
-**Bad Example:**
+:weary: **Bad Example:**
 ```cpp
     float* pointer_name;
     int& reference_name; 
@@ -170,7 +171,7 @@
 
 * Strings must​ ​ be​ ​ written​ ​ between​ ​ double​ ​ quotes​ ​ ”.
 
-**Good example:**
+:smiley: **Good example:**
 ```cpp
     ask_name = "Whats is your name? ";
 ```
@@ -185,7 +186,7 @@
 * The​ ​ next​ ​ line​ ​ after​ ​ the​ ​ class​ ​ signature or file​ ​ have​ ​ to​ ​ be​ ​ a ​ ​ blank​ ​ line.
 * All files finish with blank lines.
 
-**Good example:**
+:smiley: **Good example:**
 ```cpp
     void state_moving_crouch()
     {
@@ -193,7 +194,7 @@
         this -> player -> speed = 20;
     }
 ```
-**Bad Example:**
+:weary: **Bad Example:**
 ```cpp
     void state_moving_crouch(){
     this->player->maxSpeed *= 2;
@@ -209,7 +210,7 @@
 * After​ ​ all​ ​ 'if'​ ​ or​ ​ 'else​ ​ if'​ ​ structure,​ ​ an​ ​ 'else'​ ​ structure​ ​ is​ ​ always​ ​ needed.
 * Avoid nested if statements — they can become very hard to understand and debug.
 
-**Good example:**
+:smiley: **Good example:**
 ```cpp
     if​ ​( ​person_age​​ < ​18​ &&​ ​//​ ​There​ ​ is​ ​ more​ ​ than​ ​ 80​ ​ characters​ ​ here
         person_vip ==​ NULL )​ ​
@@ -229,7 +230,7 @@
         cout​ << ​ "Monday"​;
       }
 ```
-**Bad Example:**
+:weary: **Bad Example:**
 ```cpp
     if(cond1) cout << 1;
     else if (cond2) cout << 2;
@@ -239,8 +240,8 @@
 
 * Defaults​ ​ and​ ​ cases​ ​ have​ ​ to​ ​ be​ ​ indented like an if statement;
 * ​Statements​ ​ of​ ​ switch​ ​ case​ ​ or​ ​ default​ ​ have​ ​ to​ ​ be​ ​ in​ ​ the​ ​ next​ ​ line​ ​after braces  and indented. 
-
-**Good example:**
+ 
+:smiley: **Good example:**
 ```cpp
     switch​ ​ ( day_week​ ​ ) 
     {
@@ -256,7 +257,7 @@
         break;
     }
 ```
-**Bad Example:**
+:weary: **Bad Example:**
 ```cpp
     switch​(day_week​ ​){
     case​ ​ 1: ​cout​ << ​ "Sunday"​;
@@ -272,27 +273,27 @@
 
 * While follows the same if pattern.
 
-**Good example:**
+:smiley: **Good example:**
 ```cpp
     while ( count < number_elements ) 
     {
         sum_elements = sum_elements + 1;
     }
 ```
-**Bad Example:**
+:weary: **Bad Example:**
 ```cpp
     while (condition) continue ;
 ```
 * The format while(true) should be used for infinite loops.
 
-**Good example:**
+:smiley: **Good example:**
 ```cpp
     while ( true ) 
     {
         //  ...
     }
 ```
-**Bad Example:**
+:weary: **Bad Example:**
 ```cpp
     while (;;)
     {
@@ -311,7 +312,7 @@
 
 * The for structure follows the same if pattern.
 
-**Good example:**
+:smiley: **Good example:**
 ```cpp
     int i = 0;
     for ( i = 0;  i  <  number_elements;  i++ ) 
@@ -319,13 +320,13 @@
         cout << number_elements;
     }
 ```
-**Bad Example:**
+:weary: **Bad Example:**
 ```cpp
     for (condition) continue;
 ```
 * Only loop control statements must be included in the for() construction.
 
-**Good example:**
+:smiley: **Good example:**
 ```cpp
     sum = 0;
     for( i = 0;  i < 100;  i++ ) 
@@ -333,7 +334,7 @@
         sum += value[i];
     }
 ```
-**Bad Example:**
+:weary: **Bad Example:**
 ```cpp
     for(i =  0; sum = 0; i < 100; i++)
     {
@@ -345,22 +346,22 @@
 * Comments begin with capital letter
 * Use only // in comments to one line
 
-**Good example:**
+:smiley: **Good example:**
 ```cpp
     // This is a simple comment.
 ```
-**Bad Example:**
+:weary: **Bad Example:**
 ```cpp
     /*This is a simple comment*/	
 ```
 * Comments with more than one line should start with / * and close with * / following the structure of the following example:
 
-**Good example:**
+:smiley: **Good example:**
 ```cpp
     /* This function calculates the profit
        of the month in the sales department */
 ```
-**Bad Example:**
+:weary: **Bad Example:**
 ```cpp
     // This function calculates the profit
     // of the month in the sales department 
@@ -372,7 +373,7 @@
 * There must always be the name of the project
 * There must always be the name of the college.
 
-**Good example:**
+:smiley: **Good example:**
 ```cpp 	  
     	  /* Nome do Jogo 
     	   * Universidade de Brasília - FGA
