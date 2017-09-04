@@ -25,7 +25,7 @@
 :smiley: **Good example:** 
 
 ```cpp
-    tower();
+    tower ();
 ```
 :weary: **Bad Example:**
 ```cpp
@@ -188,7 +188,7 @@
 
 :smiley: **Good example:**
 ```cpp
-    void state_moving_crouch()
+    void state_moving_crouch ()
     {
         this -> player -> max_speed *= 2;
         this -> player -> speed = 20;
@@ -243,7 +243,7 @@
  
 :smiley: **Good example:**
 ```cpp
-    switch​ ​ ( day_week​ ​ ) 
+    switch​ ​ ( day_week​ ​) 
     {
     case​ ​ 1:
         cout​ << ​ "Sunday"​;
@@ -331,7 +331,7 @@
     sum = 0;
     for( i = 0;  i < 100;  i++ ) 
     {
-        sum += value[i];
+        sum += value [ i ];
     }
 ```
 :weary: **Bad Example:**
