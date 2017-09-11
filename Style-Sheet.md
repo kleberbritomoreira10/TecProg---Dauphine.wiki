@@ -400,3 +400,18 @@ The catch will begin after a simple space in the same line to which the try key 
               newPhrase = phrase.toUpperCase();
             }
 ```
+
+## 18 - Writing Doc Comments
+A doc comment is written in HTML and must precede a class, field, constructor or method declaration. It is made up of two parts -- a description followed by block tags. In this example, the block tags are @param, @return, and @see.
+
+:smiley: **Good example:** 
+
+```cpp
+/* 
+Updates the position of the dynamic entity
+Update is based on what input was recieved, and the players velocity.
+@param dt_ : Delta time. Time elapsed between one frame and the other
+@return A bool array with the sides the DynamicEntity collided.
+@see StateBoss::exit
+*/
+```
