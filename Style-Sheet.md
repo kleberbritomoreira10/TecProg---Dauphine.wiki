@@ -359,7 +359,7 @@
 :smiley: **Good example:**
 ```cpp
     /* This function calculates the profit
-       of the month in the sales department */
+     * of the month in the sales department */
 ```
 :weary: **Bad Example:**
 ```cpp
