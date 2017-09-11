@@ -1,5 +1,5 @@
 **Backlog**
-* Create style sheet in C++;
+* Create style sheet in C and C++;
 * Execute project Dauphine;
 * Applying style sheet in **src/*.cpp** and **include/*.h**.
 
