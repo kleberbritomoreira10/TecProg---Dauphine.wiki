@@ -391,7 +391,7 @@ The catch will begin after a simple space in the same line to which the try key 
 
 ```cpp
           Try {
-              new_phrase = phrase.toUpperCase();
+            new_phrase = phrase.toUpperCase();
           } catch(NullPointerException e) // CATCH OF THE POSSIBLE EXCEPTION. 
             {
               // Exception handling
