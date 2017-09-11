@@ -402,7 +402,7 @@ The catch will begin after a simple space in the same line to which the try key 
 ```
 
 ## 18 - Writing Doc Comments
-A doc comment is written in HTML and must precede a class, field, constructor or method declaration. It is made up of two parts -- a description followed by block tags. In this example, the block tags are @param, @return, and @see.
+A doc comment is written in HTML and must precede a class, field, constructor or method declaration. It is made up of two parts -- a description followed by block tags. In this example, the block tags are @param (methods and constructors only), @return(methods only), and @see(refer to another symbol or resource that may be related to the one being documented).
 
 :smiley: **Good example:** 
 
