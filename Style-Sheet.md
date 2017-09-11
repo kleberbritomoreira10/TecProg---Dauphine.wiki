@@ -16,7 +16,7 @@
 14 - [Repetition ​ structure:​ ​ For](https://github.com/kleberbritomoreira10/TecProg---Dauphine/wiki/Style-Sheet#15---comments)<br>
 15 - [Comments](https://github.com/kleberbritomoreira10/TecProg---Dauphine/wiki/Style-Sheet#comments)<br>
 16 - [Header Style](https://github.com/kleberbritomoreira10/TecProg---Dauphine/wiki/Style-Sheet#16---header-style)<br>
-17 - [Exception handling](https://github.com/kleberbritomoreira10/TecProg---Dauphine/wiki/Style-Sheet/_edit#17---exception-handling)
+17 - [Exception handling](https://github.com/kleberbritomoreira10/TecProg---Dauphine/wiki/Style-Sheet#17---exception-handling)
 
 ## 1 - Naming Conventions:
 
