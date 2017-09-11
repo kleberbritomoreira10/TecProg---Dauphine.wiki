@@ -383,12 +383,12 @@
     	   * functionality of this module even with indented code examples.
     	   * Class/Function however should not be documented here*/
 ```
-## Exception handling:
+## 17 - Exception handling:
 The exception handling follows the same pattern already presented here for conditional if and else.  
 The catch will begin after a simple space in the same line to which the try key closes.  
 Example:
 
-
+```cpp
           Try {
               new_phrase = phrase.toUpperCase();
           } catch(NullPointerException e) // CATCH OF THE POSSIBLE EXCEPTION. 
@@ -398,3 +398,4 @@ Example:
               phrase = "empty phrase";
               newPhrase = phrase.toUpperCase();
             }
+```
