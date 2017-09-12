@@ -18,7 +18,7 @@ Total:
 
 ![](http://i63.tinypic.com/2zod5k5.png)
 
-* Felipe
+* Filipe
 
 ![](http://i64.tinypic.com/v31roi.png)
 
