@@ -391,12 +391,13 @@ The catch will begin after a simple space in the same line to which the try key 
 :smiley: **Good example:** 
 
 ```cpp
-          Try {
+          Try 
+          {
             new_phrase = phrase.toUpperCase();
-          } catch(NullPointerException e) // CATCH OF THE POSSIBLE EXCEPTION. 
+          } catch(.....) // CATCH OF THE POSSIBLE EXCEPTION. 
             {
               // Exception handling
-              System.out.println("The initial phrase is null, it was assigned a default value");
+              cout << "The initial phrase is null, it was assigned a default value";
               phrase = "empty phrase";
               newPhrase = phrase.toUpperCase();
             }
