@@ -18,6 +18,7 @@
 16 - [Header Style](https://github.com/kleberbritomoreira10/TecProg---Dauphine/wiki/Style-Sheet#16---header-style)<br>
 17 - [Exception handling](https://github.com/kleberbritomoreira10/TecProg---Dauphine/wiki/Style-Sheet#17---exception-handling)  
 18 - [Writing Doc Comments](https://github.com/kleberbritomoreira10/TecProg---Dauphine/wiki/Style-Sheet#18---writing-doc-comments)
+19 - [Comments for Data Declarations]()
 
 ## 1 - Naming Conventions:
 
@@ -416,4 +417,17 @@ Update is based on what input was recieved, and the players velocity.
 @return A bool array with the sides the DynamicEntity collided.
 @see StateBoss::exit
 */
+```
+
+## 19 - Comments for Data Declarations
+Use endline comments to annotate data declarations Endline comments are useful for annotating data declarations because they don’t have the same systemic problems as endline comments on code, provided that you have enough width. With 132 columns,you can usually write a meaningful comment beside each data declaration:
+
+:smiley: **Good example:** 
+
+```cpp
+
+int boundary = 0; // upper index of sorted part of array
+String insertVal = BLANK; // data elmt to insert in sorted part of array
+int insertPos = 0; // position to insert elmt in sorted part of array 
+
 ```
