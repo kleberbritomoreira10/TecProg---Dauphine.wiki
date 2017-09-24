@@ -427,7 +427,6 @@ Use endline comments to annotate data declarations Endline comments are useful f
 ```cpp
 
 int boundary = 0; // upper index of sorted part of array
-String insertVal = BLANK; // data elmt to insert in sorted part of array
 int insertPos = 0; // position to insert elmt in sorted part of array 
 
 ```
